@@ -166,5 +166,4 @@ completed.
 
 - IS355 Networking and Cyber Security Project Specification.
 - [diagrams.net](https://app.diagrams.net/)
-- [OpenAI ChatGPT](https://chatgpt.com/) – Assistance with 
-  network design, VLAN organization, and project documentation.
+
