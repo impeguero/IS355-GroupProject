@@ -3,7 +3,7 @@
 # IS355 Networking and Cyber Security
 ## Fitness Center Network Design – Project Draft
 
-**Author(s):** [Isabel Peguerp]  
+**Author(s):** [Isabel Peguero]  
 **Project Status:** In Progress
 
 ---
