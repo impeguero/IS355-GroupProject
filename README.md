@@ -50,9 +50,8 @@ The proposed network includes:
 The following diagram represents the proposed network design 
 for the fitness center.
 
-![Fitness Center Network Design](FitnessNetwork.png)
+![Fitness Center Network Design](images/Draft.png)
 
-[View Editable Network Diagram](FitnessNetwork.drawio)
 
 ## 5. Network Design
 
