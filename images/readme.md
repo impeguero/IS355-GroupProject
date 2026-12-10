@@ -76,5 +76,4 @@ The next stage of the project will focus on:
 •	IS355 Networking and Cyber Security Project Specification.
 •	diagrams.net. https://app.diagrams.net/
 •	OpenAI, ChatGPT. Used to assist with network organization, VLAN design, and drafting the initial project documentation.
-<img width="468" height="635" alt="image" src="https://github.com/user-attachments/assets/37540b16-127b-4927-9b5b-ddc0dbdab824" />
 
