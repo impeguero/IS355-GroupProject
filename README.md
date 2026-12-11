@@ -12,7 +12,7 @@ The project also explores cloud services, backup strategies, potential cybersecu
 
 ## Statement of Contributions
 
-Although this project originally began as a group assignment, the final project was completed independently by Isabel Peguero.
+Although this project originally began as a group assignment, I, Isabel Peguero completed the final project independently.
 
 Additional information about the original group, individual contributions, and challenges experienced throughout the project can be found in the Project Reflection.
 
