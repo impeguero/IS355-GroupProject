@@ -158,3 +158,39 @@ Overall, I believe using cloud services would benefit the fitness center because
 Before completing this part of the project, I did not realize how many different factors needed to be considered when choosing a cloud server. I learned that the cost depends on more than just storage and that factors such as RAM, CPU, location, and data transfers can also affect the price.
 
 Based on my research and pricing estimates, Microsoft Azure would be the more affordable option for the fitness center's current needs.
+
+## Backup Strategies
+
+### Local Backup Only
+
+The fitness center could store backups on a separate storage device within the building. This would allow employees to recover information quickly without needing an internet connection. The fitness center would also have more control over its confidential information.
+
+However, if the building experienced a fire, flood, theft, or ransomware attack, both the original information and the backup could be affected.
+
+### Cloud Backup with Encryption
+
+The fitness center could encrypt its membership information before sending it to a cloud backup server. This would protect confidential information and allow the business to recover its files if something happened to its local equipment.
+
+The disadvantages include monthly cloud storage costs, dependence on an internet connection, and the responsibility of managing encryption keys.
+
+### Cloud Backup Without Client-Side Encryption
+
+Backing up information without encrypting it before uploading would be easier to manage and would still allow the fitness center to recover information from another location.
+
+However, this would give the fitness center less control over the protection of confidential membership information. If the cloud account was compromised, unauthorized individuals could potentially access the files.
+
+### Recommended Backup Strategy
+
+I would recommend that the fitness center use both local backups and encrypted cloud backups.
+
+The fitness center could follow the 3-2-1 backup strategy by maintaining three copies of important information, using two different types of storage media, and keeping one copy in a separate location.
+
+This would help the fitness center recover information after equipment failure, theft, accidental deletion, or a cyberattack.
+
+## Personal University Backup Strategies
+
+For my university work, I could use Google Drive and Microsoft OneDrive to store important assignments, presentations, and documents.
+
+If my laptop was stolen, I would still be able to access my assignments by signing into my account on another device.
+
+I could also use an external hard drive with Apple's Time Machine to maintain an additional backup of my files. Having multiple backup methods would reduce the chances of losing important schoolwork.
