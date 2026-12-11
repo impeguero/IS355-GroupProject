@@ -90,29 +90,9 @@ Source:
 - [Cybersecurity Preparedness of Small-to-Medium Businesses](https://doi.org/10.1016/j.cose.2024.104026)
 - Published in Computers & Security
 
-### 2. Cybersecurity Awareness in Small Businesses (2023)
 
-This article explains the importance of cybersecurity awareness within small and medium-sized businesses. Smaller businesses may lack the resources, knowledge, and experience needed to properly protect their networks.
 
-This research supports the recommendation to provide cybersecurity training to fitness center employees and teach them how to recognize potential security threats.
-
-Source:
-
-- [A Quest for Research and Knowledge Gaps in Cybersecurity Awareness for Small and Medium-Sized Enterprises](https://doi.org/10.1016/j.cosrev.2023.100592)
-- Published in Computer Science Review
-
-### 3. Email Phishing and Employee Training (2024)
-
-This article examines how effective employee training is at preventing phishing attacks. The research discusses how regular practice and feedback can help employees become better at recognizing suspicious emails.
-
-This information is relevant to the fitness center because employees could accidentally expose confidential membership information by clicking on a harmful link or opening a suspicious email.
-
-Source:
-
-- [Exploring the Evidence for Email Phishing Training: A Scoping Review](https://doi.org/10.1016/j.cose.2023.103695)
-- Published in Computers & Security
-
-### 4. Cybersecurity Risks in IoT Devices (2026)
+### 2. Cybersecurity Risks in IoT Devices (2026)
 
 This article discusses security weaknesses found in Internet of Things (IoT) devices and different ways businesses can protect these devices from cybersecurity threats.
 
@@ -123,7 +103,7 @@ Source:
 - [Cybersecurity Vulnerabilities in IoT Devices](https://www.nature.com/articles/s44287-026-00296-5)
 - Published in Nature Reviews Electrical Engineering
 
-### 5. Cybersecurity in Video Surveillance Systems (2026)
+### 3. Cybersecurity in Video Surveillance Systems (2026)
 
 This article examines security risks associated with internet-connected security cameras. Some of the risks discussed include default passwords, outdated software, unencrypted video recordings, and weak access controls.
 
