@@ -144,7 +144,7 @@ The security measures discussed in this section are recommendations and have not
 The following files contain the pricing estimates that I created using the Microsoft Azure and AWS pricing calculators.
 
 - [Microsoft Azure Pricing Estimate](AzureEstimate.xlsx)
-- [Amazon Web Services Pricing Estimate](images/images/AWSEstimate.pdf.png)
+- [Amazon Web Services Pricing Estimate](images/AWSEstimate.pdf.png)
 
 ### Resources
 
