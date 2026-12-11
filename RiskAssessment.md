@@ -119,7 +119,7 @@ The Threat-Vulnerability-Asset (TVA) Matrix shows the relationship between the d
 
 This matrix helped me better understand how one threat could affect multiple assets within the fitness center.
 
-![TVA Matrix](TVAMatrix.png)
+![TVA Matrix](images/TVAMatrix.png)(images/TVAMatrix2.png)(images/TVAMatrix3.png)(images/TVAMatrix4.png)(images/TVAMatrix5.png)
 
 ## Conclusion
 
