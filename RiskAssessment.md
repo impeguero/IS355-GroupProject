@@ -158,7 +158,7 @@ Below are screenshots of my completed TVA Matrix.
 ![TVA Matrix](images/RiskAssesment.png)
 ![TVA Matrix](images/RiskAssesment2.png)
 ![TVA Matrix](images/RiskAssesment3.png)
-![TVA Matrix](images/RiskAssesment4.png)
+![TVA Matrix](images/RiskAssement4.png)
 
 
 
