@@ -30,7 +30,7 @@ The project also explores cloud services, backup strategies, potential cybersecu
 ## Cloud Pricing Estimates
 
 - [Microsoft Azure Pricing Estimate](AzureEstimate.xlsx)
-- [AWS Pricing Estimate](AWSEstimate.csv)
+- [AWS Pricing Estimate](AWSEstimate.csv.numbers)
 
 ## Risk Assessment
 
