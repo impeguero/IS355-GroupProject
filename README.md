@@ -23,7 +23,7 @@ The project also explores cloud services, backup strategies, potential cybersecu
 
 ## Network Diagram
 
-![Fitness Center Network Design](NetworkDesign.png)
+![Fitness Center Network Design](images/NetworkDesign.png)
 
 [Download the editable network diagram](NetworkDesign.drawio)
 
@@ -38,4 +38,9 @@ The project also explores cloud services, backup strategies, potential cybersecu
 
 ### TVA Matrix
 
-![TVA Matrix](TVAMatrix.png)
+![TVA Matrix](images/TVAMatrix.png)
+![TVA Matrix](images/TVAMatrix2.png)
+![TVA Matrix](images/TVAMatrix3.png)
+![TVA Matrix](images/TVAMatrix4.png)
+![TVA Matrix](images/TVAMatrix5.png)
+
