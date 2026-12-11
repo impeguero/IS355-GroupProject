@@ -1,135 +1,197 @@
-
 # Cybersecurity Risk Assessment
 
-## Introduction
+## 1. Introduction
 
-The purpose of this risk assessment was to identify possible threats and vulnerabilities within the fitness center's network. I wanted to determine which areas of the business were most at risk and what could be done to better protect them.
+The purpose of this risk assessment was to identify potential threats and weaknesses within my fitness center's network.
 
-The fitness center relies on technology to manage memberships, process payments, monitor security cameras, and control who enters the building. If something were to happen to these systems, the fitness center could lose important information, money, or access to the technology it needs to operate.
+Since the fitness center uses technology to manage memberships, process payments, monitor security cameras, and allow members to enter the building, it is important to make sure these systems are protected.
 
-## Asset Identification
+I used the Excel template provided in class to identify important assets and determine the risks associated with them.
 
-For my risk assessment, I identified 45 assets and organized them into six different categories: data, hardware, software, networks, people, and processes.
+## 2. Asset Identification
 
-Some of the main assets I identified were:
+For my risk assessment, I identified 36 assets and separated them into six different categories.
 
-- Membership records
+| Asset Category | Number of Assets |
+|---|---:|
+| Data | 7 |
+| Hardware | 11 |
+| Software | 4 |
+| Network | 6 |
+| People | 6 |
+| Processes | 2 |
+| **Total** | **36** |
+
+### Data
+
 - Member personal information
-- Membership server
-- Reception computers
-- Cloud payment services
-- Security cameras
+- Membership records
+- Class bookings
+- Payment records
+- Security camera footage
+- Keycard access records
+- Backup files
+
+### Hardware
+
+- Reception computer 1
+- Reception computer 2
+- Local membership server
 - Router and firewall
 - Network switch
-- Staff and guest Wi-Fi
-- Backup storage
+- Staff wireless access point
+- Guest wireless access point
+- Security cameras
+- Network video recorder
 - Keycard entry system
-- Employees and gym members
+- Backup storage
 
-I chose these assets because they are important to the daily operations of the fitness center. I also included employees and business processes because not all cybersecurity issues are caused by technology. Human error can also create security problems.
+### Software
 
-## Threats and Vulnerabilities
+- Windows operating system
+- Membership management software
+- Keycard management software
+- Backup software
 
-After identifying the assets, I looked at the different threats and vulnerabilities that could affect them.
+### Network
 
-### Threats
+- Staff network
+- Guest network
+- Security camera network
+- Keycard network
+- Server network
+- Internet connection
 
-- Ransomware
-- Malware
-- Phishing
-- Unauthorized access
-- Equipment failure
-- Data theft
-- Human error
-- Natural disasters
-- Vandalism
+### People
 
-### Vulnerabilities
+- Fitness center manager
+- Reception employees
+- IT administrator
+- Fitness instructors
+- Gym members
+- Payment service provider
 
-- Weak passwords
-- Outdated software
-- Incorrect firewall settings
-- Lack of employee training
-- Unprotected backup files
-- Poor network separation
-- Former employees still having access to accounts
+### Processes
 
-Some of these threats could be prevented by having better security measures in place. However, other threats, such as equipment failure and natural disasters, are harder to prevent. This is why it is important for the fitness center to have a backup and recovery plan.
+- Membership registration
+- Member check-in
 
-## Risk Assessment Method
+I chose these assets because they are all involved in running the fitness center. Some are more important than others, but each could cause problems for the business if something went wrong.
 
-To complete my risk assessment, I used an Excel spreadsheet to organize the assets, threats, and vulnerabilities.
+## 3. Threats and Vulnerabilities
 
-I assigned each risk a likelihood and impact rating. The likelihood rating represents how likely something is to happen, while the impact rating represents how serious the consequences could be.
+After identifying my assets, I looked at the different threats and weaknesses that could affect them.
 
-I then ranked the risks based on which ones I believed would cause the most problems for the fitness center.
+| Asset | Threat | Vulnerability or Concern |
+|---|---|---|
+| Member personal information | Espionage and trespass | Weak passwords |
+| Membership records | Software attacks | Ransomware |
+| Class bookings | People errors | Accidental deletion of bookings |
+| Payment records | Espionage and trespass | Weak login security |
+| Router and firewall | People errors | Incorrect firewall settings |
+| Guest wireless access point | Espionage and trespass | Poor network separation |
+| Backup storage | Forces of nature | Fire or water damage |
+| Windows operating system | Technological obsolescence | Outdated software |
+| Keycard management software | Technical software failures or errors | Incorrect access permissions |
+| Backup software | Technical software failures or errors | Failure to save important files |
+| Staff network | Software attacks | Malware spreading between devices |
+| Reception employees | People errors | Accidentally sharing private information |
+| Fitness center manager | Software attacks | Phishing emails |
+| Internet connection | Changing quality of services | Internet outages |
 
-## Risk Assessment Results
+Something I noticed while completing this assessment was that not every cybersecurity threat comes from a hacker. Employees making mistakes, equipment breaking, and software becoming outdated can also create problems for the fitness center.
 
-After completing my risk assessment, I identified 45 potential risks.
+## 4. Risk Assessment Method and Results
 
-| Risk Level | Number of Risks | Percentage |
-|---|---:|---:|
-| Very High | 0 | 0% |
-| High | 17 | 37.8% |
-| Moderate | 25 | 55.6% |
-| Low | 3 | 6.7% |
-| Very Low | 0 | 0% |
-| **Total** | **45** | **100%** |
+To determine the risk level of each asset, I considered two factors:
 
-*Percentages are rounded.*
+- **Likelihood:** How likely the threat is to happen.
+- **Impact:** How much damage the threat could cause.
 
-Most of the risks I identified were moderate. However, there were also several high risks that I believe the fitness center should focus on first.
+I entered these ratings into the Excel template, which determined the overall risk level.
 
-One of my biggest concerns was ransomware affecting the membership records. Since the fitness center uses these records every day, losing access to them could make it difficult for employees to check in members, manage memberships, and make class bookings.
+Some of the risks that received a high rating in my assessment are shown below.
 
-Another concern was someone gaining unauthorized access to members' personal information. Members trust the fitness center with their private information, so it is important that this information is properly protected.
+| Asset | Risk | Likelihood | Impact | Risk Level |
+|---|---|---|---|---|
+| Membership records | Ransomware locks membership records | High | High | High |
+| Member personal information | Weak passwords allow unauthorized access | High | High | High |
+| Payment records | Weak login security | High | High | High |
+| Backup files | Ransomware damages backup files | High | High | High |
+| Guest wireless access point | Guests gain access to private systems | High | High | High |
+| Router and firewall | Incorrect firewall settings | High | High | High |
+| Server network | Malware spreads to the membership server | High | High | High |
+| Staff network | Malware spreads between devices | High | High | High |
+| Windows operating system | Outdated software | High | High | High |
+| Reception employees | Accidentally sharing private information | High | High | High |
 
-I also identified poor network separation as a major risk. Members using the guest Wi-Fi should not be able to access the staff computers or membership server. This is one of the main reasons I decided to include separate VLANs in my network design.
+One of my biggest concerns is protecting members' personal information and membership records. If this information was stolen or lost, employees could have trouble doing their jobs, and members might not feel comfortable sharing their personal information anymore.
 
-Lastly, I believe backup protection is extremely important. If the membership server stopped working or experienced a ransomware attack, the fitness center would need a way to recover its information without having to start over.
+I also think separating the guest network from the other networks is important because gym members should not be able to access the same systems as employees.
 
-## Recommended Security Measures
+## 5. Threat-Vulnerability-Asset Matrix
 
-Based on my risk assessment, I would recommend that the fitness center use the following security measures:
+The Threat-Vulnerability-Asset (TVA) Matrix shows the relationship between the threats, vulnerabilities, and assets identified in my spreadsheet.
 
-- Require strong passwords.
-- Use multi-factor authentication.
-- Separate staff and guest networks using VLANs.
-- Use a firewall to prevent unauthorized access.
-- Regularly update software and operating systems.
-- Perform regular backups of important information.
-- Encrypt confidential information and backup files.
-- Train employees on how to recognize phishing emails.
-- Remove former employees' access to company accounts.
-- Monitor the network for suspicious activity.
-- Regularly test backups to make sure information can be recovered.
+Each code represents a different combination of a threat, vulnerability, and asset.
 
-I believe these security measures would help reduce many of the risks I identified. Although they would not completely eliminate every risk, they would help the fitness center be better prepared if something were to happen.
+For example, T2V1A2 represents Threat 2, Vulnerability 1, and Asset 2. In my spreadsheet, this represents ransomware affecting membership records.
 
-## Risk Assessment Spreadsheet
+Some other examples from my TVA Matrix include:
 
-The Excel spreadsheet below contains my completed risk assessment, including the assets, threats, vulnerabilities, likelihood ratings, impact ratings, and risk rankings.
+| TVA Code | Asset | Threat |
+|---|---|---|
+| T4V1A1 | Member personal information | Espionage and trespass |
+| T2V1A2 | Membership records | Software attacks |
+| T2V1A7 | Backup files | Software attacks |
+| T1V1A11 | Router and firewall | People errors |
+| T4V1A14 | Guest wireless access point | Espionage and trespass |
+| T7V1A18 | Backup storage | Forces of nature |
+| T6V1A19 | Windows operating system | Technological obsolescence |
+| T9V1A25 | Backup software | Technical software failures or errors |
+| T2V1A30 | Server network | Software attacks |
 
-[View Completed Risk Assessment](RiskAssessment.xlsx)
+### TVA Matrix Screenshots
 
-## Threat-Vulnerability-Asset Matrix
+Below are screenshots of my completed TVA Matrix.
 
-The Threat-Vulnerability-Asset (TVA) Matrix shows the relationship between the different assets, threats, and vulnerabilities I identified.
+![TVA Matrix](images/RiskAssesment.png)
+![TVA Matrix](images/RiskAssesment2.png)
+![TVA Matrix](images/RiskAssesment3.png)
+![TVA Matrix](images/RiskAssesment4.png)
 
-This matrix helped me better understand how one threat could affect multiple assets within the fitness center.
 
-![TVA Matrix](images/TVAMatrix.png)
-![TVA Matrix](images/TVAMatrix2.png)
-![TVA Matrix](images/TVAMatrix3.png)
-![TVA Matrix](images/TVAMatrix4.png)
-![TVA Matrix](images/TVAMatrix5.png)
 
-## Conclusion
+### Risk Assessment Spreadsheet
 
-Before completing this risk assessment, I did not realize how many different cybersecurity risks a small business could face. I originally thought cybersecurity was mainly about preventing hackers from accessing a network. However, this activity helped me realize that things like human error, equipment failure, weak passwords, and outdated software can also cause serious problems.
+My completed Excel spreadsheet contains all 36 assets, their vulnerabilities, likelihood and impact ratings, and the TVA Matrix.
 
-I also learned why it is important to rank risks instead of treating every risk the same. A small business like a fitness center may not have the money or resources to address every issue at once, so it is important to focus on the biggest risks first.
+[View my completed Risk Assessment Spreadsheet](RiskAssessment.xlsx)
 
-Overall, completing this risk assessment helped me understand why certain security measures were necessary for my network design and how they could help protect the fitness center and its members.
+## 6. Recommended Improvements
+
+Based on the risks I identified, I would recommend that the fitness center:
+
+- Separate the staff, guest, server, and security networks using VLANs.
+- Require strong passwords and multifactor authentication.
+- Regularly update computers and software.
+- Keep local and encrypted cloud backups.
+- Test backups to make sure they are working.
+- Teach employees how to recognize phishing emails.
+- Limit who can access confidential membership information.
+- Regularly check firewall settings.
+
+I chose these recommendations because they address several of the risks that received high ratings in my assessment.
+
+More information about these recommendations can be found in my [Recommended Security Controls](SecurityControls.md) section.
+
+## 7. Conclusion
+
+Completing this risk assessment helped me realize how many different things need to be considered when designing a secure network.
+
+Before this assignment, I did not really think about how something as simple as an employee making a mistake or forgetting to update a computer could affect an entire business.
+
+Since my fitness center is based on a proposed network, my risk ratings are estimates rather than results from an actual business.
+
+Overall, I think separating the networks, protecting membership information, updating software, and keeping secure backups would be some of the most important steps in protecting the fitness center.
 
